@@ -1,0 +1,44 @@
+{
+    "creators": [
+        {
+            "name": "Perez-Eugenio, E. F.",
+            "orcid": "0009-0006-3228-4847",
+            "affiliation": "Independent Researcher, Leon, Guanajuato, Mexico"
+        }
+    ],
+    "title": "Energy Cost of Boundary Imposition: The Casimir Effect as Physical Realization of the Hollands-Ranallo Complexity",
+    "description": "Hollands and Ranallo (2023) proved that the complexity of imposing a boundary condition in algebraic quantum field theory equals the logarithm of the Jones index [M:N] of the associated subfactor inclusion, and identified a missing ingredient: a property linking this complexity to energy transfer or cost. We provide that ingredient. The Casimir energy E = C*E(L)/L^D, verified across 54 independently computed physical systems spanning eight domains and 60 orders of magnitude in scale, is the energy realization of the Hollands-Ranallo complexity: the scaling exponent D equals the Jones index [M:N]. In all 54 systems D in {1,2,3,4}, consistent with the Doplicher-Haag-Roberts theorem and the Jones lattice. A formal proof of D = [M:N] from first principles remains open.",
+    "version": "1.0.0",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "language": "eng",
+    "keywords": [
+        "Jones index",
+        "Casimir effect",
+        "Hollands-Ranallo",
+        "subfactors",
+        "DHR superselection theory",
+        "boundary complexity",
+        "operator algebras",
+        "mathematical physics"
+    ],
+    "related_identifiers": [
+        {
+            "identifier": "https://doi.org/10.5281/zenodo.19376800",
+            "relation": "isSupplementTo",
+            "resource_type": "publication-preprint"
+        },
+        {
+            "identifier": "https://doi.org/10.5281/zenodo.19381170",
+            "relation": "isRelatedTo",
+            "resource_type": "publication-preprint"
+        },
+        {
+            "identifier": "https://doi.org/10.5281/zenodo.19226963",
+            "relation": "isSupplementedBy",
+            "resource_type": "software"
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Energy Cost of Boundary Imposition: The Casimir Effect as Physical Realization of the Hollands–Ranallo Complexity"
+authors:
+  - family-names: "Perez-Eugenio"
+    given-names: "E. F."
+    orcid: "https://orcid.org/0009-0006-3228-4847"
+    affiliation: "Independent Researcher, León, Guanajuato, Mexico"
+date-released: 2026-04-21
+abstract: >
+  Hollands and Ranallo (2023) proved that the complexity of imposing a boundary
+  condition in algebraic quantum field theory equals the logarithm of the Jones
+  index of the associated subfactor inclusion, and identified a missing ingredient:
+  a property linking this complexity to energy transfer or cost. We provide that
+  ingredient. The Casimir energy E = C·ℰ(L)/L^D, verified across 54 independently
+  computed physical systems spanning eight domains and 60 orders of magnitude in
+  scale, is the energy realization of the Hollands–Ranallo complexity: the scaling
+  exponent D equals the Jones index [M:N]. A formal proof of D = [M:N] from first
+  principles remains open.
+keywords:
+  - Jones index
+  - Casimir effect
+  - Hollands-Ranallo
+  - subfactors
+  - DHR superselection theory
+  - boundary complexity
+  - operator algebras
+license: CC-BY-4.0
+repository-code: "https://github.com/erickperez79/casimir-universal"
+identifiers:
+  - description: "Zenodo DOI (to be assigned at release)"
+    type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+  - description: "INSPIRE author profile"
+    type: url
+    value: "https://inspirehep.net/authors/3138440"
+references:
+  - type: article
+    title: "The Casimir Effect Across Scales: Unified Inventory, Scaling Laws, and Six Controlling Factors"
+    authors:
+      - family-names: "Perez-Eugenio"
+        given-names: "E. F."
+    doi: "10.5281/zenodo.19376800"
+    year: 2026
+  - type: article
+    title: "Complexity in algebraic quantum field theory"
+    authors:
+      - family-names: "Hollands"
+        given-names: "S."
+      - family-names: "Ranallo"
+        given-names: "A."
+    url: "https://arxiv.org/abs/2302.10013"
+    year: 2023
+  - type: article
+    title: "Notes for a quantum index theorem"
+    authors:
+      - family-names: "Longo"
+        given-names: "R."
+    journal: "Communications in Mathematical Physics"
+    volume: 222
+    pages: "45-96"
+    year: 2001
